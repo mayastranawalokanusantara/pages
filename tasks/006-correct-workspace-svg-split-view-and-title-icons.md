@@ -2,7 +2,7 @@
 id: "006"
 title: "Correct workspace SVG split view and title icons"
 type: "fix"
-status: "in-progress"
+status: "done"
 created_at: "2026-11-30"
 updated_at: "2026-11-30"
 ---
