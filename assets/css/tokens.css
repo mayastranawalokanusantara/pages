@@ -1,77 +1,73 @@
 :root {
   color-scheme: light;
 
-  --canvas: #fafafa;
-  --surface: #ffffff;
-  --surface-muted: #f4f4f5;
-  --surface-sunken: #efeff1;
-  --border: #e4e4e7;
-  --border-strong: #d4d4d8;
-  --text: #111113;
-  --text-muted: #6b6b74;
-  --text-faint: #9a9aa3;
-  --inverse: #111113;
-  --inverse-text: #fafafa;
-  --danger: #b42318;
+  --canvas: #f1f1ef;
+  --surface: #f1f1ef;
+  --surface-strong: #ffffff;
+  --surface-muted: #e7e7e4;
+  --surface-sunken: #dededa;
+  --border: #d5d5d1;
+  --border-strong: #b9b9b4;
+  --text: #0a0a0a;
+  --text-muted: #5f5f5b;
+  --text-faint: #8a8a85;
+  --inverse: #0a0a0a;
+  --inverse-hover: #2b2b2b;
+  --inverse-text: #f1f1ef;
+  --danger: #a5281d;
   --success: #3f6212;
-  --focus: rgba(17, 17, 19, 0.24);
-  --grid-line: rgba(17, 17, 19, 0.06);
-  --logo-tile: #111113;
-  --logo-ink: #fafafa;
-  --logo-border: transparent;
-  --shadow: 0 1px 2px rgba(17, 17, 19, 0.04), 0 18px 48px rgba(17, 17, 19, 0.06);
+  --focus: rgba(10, 10, 10, 0.25);
+  --grid-line: rgba(10, 10, 10, 0.06);
+  --logo-filter: none;
 
   --font-sans: "Geist", "Inter", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", "SFMono-Regular", "Cascadia Code", ui-monospace, monospace;
 
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
-  --text-base: 1rem;
-  --text-lg: 1.125rem;
-  --text-xl: 1.5rem;
-  --text-2xl: 2rem;
-  --display: clamp(2.75rem, 6.2vw, 5.4rem);
-  --heading: clamp(2rem, 4vw, 3.4rem);
-  --heading-sm: clamp(1.5rem, 2.6vw, 2.1rem);
+  --text-base: 1.0625rem;
+  --text-lg: clamp(1.125rem, 1.4vw, 1.375rem);
+  --display: clamp(3.6rem, 9.1vw, 8.4rem);
+  --heading: clamp(2.5rem, 5.7vw, 5rem);
+  --heading-sm: clamp(1.65rem, 2.8vw, 2.5rem);
 
-  --line: 1.65;
-  --container: 1180px;
-  --gutter: clamp(20px, 4vw, 40px);
-  --section-y: clamp(72px, 10vw, 128px);
-  --header-height: 68px;
+  --line: 1.55;
+  --container: 1320px;
+  --gutter: clamp(20px, 4vw, 56px);
+  --section-y: clamp(80px, 9vw, 136px);
+  --header-height: 72px;
 
-  --radius-xs: 6px;
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
-  --radius-xl: 24px;
+  --radius-xs: 2px;
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 6px;
   --radius-full: 999px;
 
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-  --fast: 140ms;
-  --base: 220ms;
+  --fast: 120ms;
+  --base: 200ms;
 }
 
 [data-theme="dark"] {
   color-scheme: dark;
 
-  --canvas: #050505;
-  --surface: #0b0b0c;
-  --surface-muted: #141416;
-  --surface-sunken: #1b1b1e;
-  --border: #232326;
-  --border-strong: #34343a;
-  --text: #d6d6d9;
-  --text-muted: #8d8d95;
-  --text-faint: #66666e;
-  --inverse: #d6d6d9;
+  --canvas: #0a0a0a;
+  --surface: #0a0a0a;
+  --surface-strong: #111111;
+  --surface-muted: #161616;
+  --surface-sunken: #1e1e1e;
+  --border: #262626;
+  --border-strong: #3a3a3a;
+  --text: #eaeae7;
+  --text-muted: #9b9b96;
+  --text-faint: #6d6d68;
+  --inverse: #eaeae7;
+  --inverse-hover: #d2d2ce;
   --inverse-text: #0a0a0a;
-  --danger: #f97066;
+  --danger: #f08a7d;
   --success: #a3c47a;
-  --focus: rgba(214, 214, 217, 0.2);
-  --grid-line: rgba(214, 214, 217, 0.06);
-  --logo-tile: #d6d6d9;
-  --logo-ink: #0a0a0a;
-  --logo-border: transparent;
-  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 18px 48px rgba(0, 0, 0, 0.34);
+  --focus: rgba(234, 234, 231, 0.22);
+  --grid-line: rgba(234, 234, 231, 0.06);
+  --logo-filter: invert(1);
 }
