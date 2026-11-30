@@ -33,7 +33,7 @@ index.html                 landing page
 site-pages/
   services.html            AI integration and delivery services
   work.html                Mayacode and Mayaagenticway product notes
-  about.html               company, operating principles, legal identity
+  about.html               company, leadership, operating principles, legal identity
   contact.html             official contact routes and mailto form
   404.html                 branded not found page
 assets/
