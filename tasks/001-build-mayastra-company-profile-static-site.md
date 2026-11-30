@@ -44,6 +44,6 @@ Mayaagenticway as the open source flagship work.
 ## Context / Notes
 - Domain: `www.mayastranawaloka.com` via existing CNAME
 - Design reference: Mayacode monochrome tokens from `src/renderer/src/styles/globals.css`
-- Verified contact: `developer.mayastranawaloka@gmail.com`
+- Verified contact: `contact@mayastranawaloka.com`
 - Verified organization: `https://github.com/mayastranawalokanusantara`
 - No invented address, phone number, client, testimonial, or performance metric

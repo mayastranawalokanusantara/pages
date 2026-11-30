@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /tasks/
 Disallow: /404.html
+Disallow: /site-pages/404.html
 
 Sitemap: https://www.mayastranawaloka.com/sitemap.xml

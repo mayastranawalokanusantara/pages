@@ -21,9 +21,11 @@ recreates the Mayacode harness interface for the landing page and work page.
 - [ ] Landing page uses a large Mayacode workspace SVG as the primary showcase
 - [ ] Landing page includes additional SVG harness states for approval and terminal review
 - [ ] Work page uses the SVG artwork instead of the CSS-only workspace sketch
+- [ ] Company copy positions AI integration as the focus, with Mayacode as the open source flagship
 - [ ] Header, footer, and favicon use the provided `assets/logo/logo.png`
 - [ ] Navbar left side shows a live UTC+7 digital clock instead of the Mayastra wordmark
 - [ ] Official contact email is `contact@mayastranawaloka.com` across every page and script
+- [ ] Only `index.html` lives at the root; every other page lives in `site-pages/`
 - [ ] All five content pages remain responsive, accessible, and internally linked
 - [ ] Browser checks pass at 1440, 390, and 320 widths in light and dark themes
 - [ ] Screenshots reviewed for flat backgrounds, large type, SVG rendering, and overflow
