@@ -2,7 +2,7 @@
 id: "002"
 title: "Redesign pages flat and add SVG harness showcases"
 type: "feature"
-status: "done"
+status: "in-progress"
 created_at: "2026-11-30"
 updated_at: "2026-11-30"
 ---
@@ -39,10 +39,10 @@ recreates the Mayacode harness interface for the landing page and work page.
 - 17 screenshots reviewed at 1440, 390, and 320 widths, including dark theme, mobile menu, and filled form.
 - The UTC+7 clock rendered as `HH:MM:SS`, the logo loaded, and the favicon points to `assets/logo/logo.png`.
 - The contact page and every mailto route use `contact@mayastranawaloka.com`.
-- Browser checks passed on the source tree and on the assembled `_site` artifact, including the root 404.
+- Browser checks passed on the source tree and on a local assembled copy of the public site.
 - Static checks passed for every local link, anchor, canonical URL, sitemap target, CSS brace pair, and SVG title.
-- The Pages workflow YAML parsed, and the assembled artifact served the dashboard and subpages correctly.
-- Forbidden glyph scan found no emojis and no em dashes in HTML, CSS, JavaScript, Markdown, XML, YAML, or SVG text.
+- GitHub Pages branch deployment serves the root index and the `site-pages/` routes; the branded 404 is at `/site-pages/404.html`.
+- Forbidden glyph scan found no emojis and no em dashes in HTML, CSS, JavaScript, Markdown, XML, or SVG text.
 
 ## Context / Notes
 - Keep the site pure HTML, CSS, and JavaScript with no runtime packages

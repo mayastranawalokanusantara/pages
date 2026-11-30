@@ -43,7 +43,6 @@ CNAME                      custom domain
 .nojekyll                  disables Jekyll processing
 robots.txt                 crawl rules
 sitemap.xml                public page index
-.github/workflows/pages.yml  deploys the assembled static artifact
 ```
 
 Only `index.html` lives at the repository root. Every other page lives in
@@ -64,13 +63,13 @@ Then open `http://localhost:8080`. Subpages live under
 
 ## Deployment
 
-The `Deploy Pages` workflow assembles `_site` from the repository root, copies
-`site-pages/404.html` to the artifact root so GitHub Pages can serve a custom 404,
-and deploys the artifact with GitHub Actions. The source tree stays clean while
-the deployed site keeps the expected root layout.
+GitHub Pages serves the `main` branch at the repository root. `CNAME` points the
+site at `www.mayastranawaloka.com`, and `.nojekyll` disables Jekyll processing.
+There is no application build step.
 
-`CNAME` points the site at `www.mayastranawaloka.com`. There is no application
-build step.
+Only `index.html` is deployed at the root. The branded error page is available at
+`/site-pages/404.html`. GitHub Pages only auto-serves a custom 404 from the
+deployment root, so unknown paths fall back to the platform error page.
 
 ## Content rules
 
