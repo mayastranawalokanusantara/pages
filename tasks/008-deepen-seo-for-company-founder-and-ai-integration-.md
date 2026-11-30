@@ -2,7 +2,7 @@
 id: "008"
 title: "Deepen SEO for company, founder, and AI integration focus"
 type: "feature"
-status: "in-progress"
+status: "done"
 created_at: "2026-11-30"
 updated_at: "2026-11-30"
 ---
