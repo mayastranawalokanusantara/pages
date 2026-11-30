@@ -12,9 +12,9 @@ and Mayaagenticway as the open source foundation.
 - One flat canvas, hairline borders, and no gradients, blur, or shadows.
 - Large Geist display type with a deliberately small set of sizes.
 - Light and dark themes with a saved browser preference.
-- A live UTC+7 clock in the navbar instead of a wordmark.
-- A supplied lotus mark from `assets/logo/logo.png` used in the header, footer,
-  and favicon.
+- A live UTC+7 clock as the only navbar brand element.
+- The supplied lotus mark from `assets/logo/logo.png` is used in the footer and
+  favicon.
 - Mayacode interface art is SVG, generated as static assets in `assets/img`.
 
 ## Stack
