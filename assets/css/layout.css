@@ -243,23 +243,27 @@
 
 .brand-stage {
   position: relative;
-  display: grid;
-  min-height: 100vh;
-  min-height: 100svh;
-  place-items: center;
+  display: block;
+  width: 100%;
+  min-height: 0;
   overflow: hidden;
-  padding: clamp(72px, 10vw, 120px) var(--gutter);
+  margin: 0;
+  padding: 0;
   background: var(--surface-strong);
+  line-height: 0;
 }
 
 .brand-stage::before {
   position: absolute;
   inset: 0 0 auto;
-  height: 58%;
+  z-index: 2;
+  height: clamp(120px, 25vw, 420px);
   background: linear-gradient(
     to bottom,
     var(--canvas) 0%,
-    rgba(241, 241, 239, 0.68) 38%,
+    rgba(241, 241, 239, 0.9) 18%,
+    rgba(241, 241, 239, 0.58) 42%,
+    rgba(241, 241, 239, 0.24) 70%,
     rgba(241, 241, 239, 0) 100%
   );
   content: "";
@@ -267,14 +271,16 @@
 }
 
 [data-theme="dark"] .brand-stage {
-  background: #050505;
+  background: #000000;
 }
 
 [data-theme="dark"] .brand-stage::before {
   background: linear-gradient(
     to bottom,
     #0a0a0a 0%,
-    rgba(10, 10, 10, 0.68) 38%,
+    rgba(10, 10, 10, 0.9) 18%,
+    rgba(10, 10, 10, 0.58) 42%,
+    rgba(10, 10, 10, 0.24) 70%,
     rgba(10, 10, 10, 0) 100%
   );
 }
@@ -282,8 +288,13 @@
 .brand-stage-logo {
   position: relative;
   z-index: 1;
-  width: min(300px, 100%);
+  display: block;
+  width: 100%;
+  max-width: none;
   height: auto;
+  margin: 0;
+  padding: 0;
+  vertical-align: bottom;
   filter: var(--logo-filter);
 }
 
