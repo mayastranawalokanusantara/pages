@@ -1,0 +1,33 @@
+# Mayastra Nawaloka Nusantara
+
+> PT MAYASTRA NAWALOKA NUSANTARA is an AI integration company based in Indonesia, founded by Gilang Teja Krishna. We connect models to products, data, and workflows through agentic systems, AI product engineering, and audit work. Mayacode is our open source coding harness.
+
+## Company
+
+- Legal name: PT MAYASTRA NAWALOKA NUSANTARA
+- Brand: Mayastra Nawaloka Nusantara
+- Founder and CEO: Gilang Teja Krishna
+- Base: Indonesia
+- Focus: AI integration, agentic systems, AI product engineering, audit and hardening
+- Contact: contact@mayastranawaloka.com
+- GitHub: https://github.com/mayastranawalokanusantara
+
+## Pages
+
+- [Home](https://www.mayastranawaloka.com/): AI integration company overview
+- [Services](https://www.mayastranawaloka.com/site-pages/services.html): AI integration, agentic workflows, AI product engineering, and audit
+- [Work](https://www.mayastranawaloka.com/site-pages/work.html): Mayacode and Mayaagenticway
+- [About](https://www.mayastranawaloka.com/site-pages/about.html): company, founder and CEO, operating principles
+- [Contact](https://www.mayastranawaloka.com/site-pages/contact.html): project inquiries
+
+## Open source
+
+- Mayacode: monochrome, local-first AI coding harness for Linux
+- Mayaagenticway: portable rules and skills bundle for AI coding agents
+- License: MIT
+
+## Notes
+
+- The site is static HTML, CSS, and JavaScript.
+- No analytics, no advertising, and no third-party trackers.
+- The only browser storage is the theme preference.

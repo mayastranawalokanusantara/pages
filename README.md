@@ -13,6 +13,7 @@ and Mayaagenticway as the open source foundation.
   is the fade into the closing brand stage.
 - Large Geist display type with a deliberately small set of sizes.
 - Light and dark themes with a saved browser preference.
+- Thin translucent scrollbars with a transparent track on every page.
 - A live UTC+7 clock as the only navbar brand element.
 - The supplied lotus mark from `assets/logo/logo.png` is used in a full-bleed
   stage below the footer, scaled to the page width with its bottom edge flush to
@@ -42,8 +43,9 @@ assets/
   css/                     flat design system and page styles
   js/                      theme, navigation, clock, form, copy behavior
   fonts/                   self-hosted Geist and Geist Mono
-  img/                     SVG Mayacode workspace, approval, and terminal art
+  img/                     SVG Mayacode artwork and the OG cover
   logo/logo.png            supplied company mark
+llms.txt                   concise company and page summary for AI crawlers
 CNAME                      custom domain
 .nojekyll                  disables Jekyll processing
 robots.txt                 crawl rules
@@ -75,6 +77,26 @@ There is no application build step.
 Only `index.html` is deployed at the root. The branded error page is available at
 `/site-pages/404.html`. GitHub Pages only auto-serves a custom 404 from the
 deployment root, so unknown paths fall back to the platform error page.
+
+## Search and identity
+
+Every indexable page carries a unique title, description, canonical URL, Open
+Graph and Twitter tags, and an inline JSON-LD graph. Shared entity IDs keep the
+company, website, founder, and contact point consistent across pages.
+
+- Organization: legal name, brand, country, GitHub, contact email, focus areas,
+  and founder reference.
+- Person: `Gilang Teja Krishna`, founder and Chief Executive Officer.
+- Home: WebPage linked to the Organization and WebSite.
+- Services: Service ItemList for AI integration, agentic workflows, product
+  engineering, and audit.
+- Work: SoftwareApplication entries for Mayacode and Mayaagenticway.
+- About: AboutPage with the Organization and founder Person.
+- Contact: ContactPage with the official ContactPoint.
+
+The social cover lives at `assets/img/og-cover.png`. `sitemap.xml`, `robots.txt`,
+and `llms.txt` keep crawler discovery explicit. No street address, phone number,
+founding date, or social profile is invented.
 
 ## Content rules
 
