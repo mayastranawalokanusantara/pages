@@ -2,7 +2,7 @@
 id: "007"
 title: "Animate the workspace SVG and restore header divider"
 type: "feature"
-status: "in-progress"
+status: "done"
 created_at: "2026-11-30"
 updated_at: "2026-11-30"
 ---
