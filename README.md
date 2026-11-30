@@ -9,12 +9,15 @@ and Mayaagenticway as the open source foundation.
 
 ## Design
 
-- One flat canvas, hairline borders, and no gradients, blur, or shadows.
+- One flat canvas, hairline borders, with no shadows or blur. The only gradient
+  is the fade into the closing brand stage.
 - Large Geist display type with a deliberately small set of sizes.
 - Light and dark themes with a saved browser preference.
 - A live UTC+7 clock as the only navbar brand element.
-- The supplied lotus mark from `assets/logo/logo.png` is used in the footer and
-  favicon.
+- The supplied lotus mark from `assets/logo/logo.png` is used in a full-screen
+  stage below the footer and as the favicon.
+- Footer identity reads `Mayastra Nawaloka Nusantara` and
+  `by PT MAYASTRA NAWALOKA NUSANTARA`.
 - Mayacode interface art is SVG, generated as static assets in `assets/img`.
 
 ## Stack

@@ -145,14 +145,6 @@ ol {
   line-height: 1.3;
 }
 
-.status-dot {
-  width: 6px;
-  height: 6px;
-  flex: 0 0 auto;
-  border-radius: var(--radius-full);
-  background: var(--text);
-}
-
 .section-head {
   max-width: 1000px;
   margin-bottom: clamp(40px, 6vw, 72px);
