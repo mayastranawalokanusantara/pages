@@ -27,6 +27,7 @@ Mayaagenticway as the open source flagship work.
 - [x] Layout verified at desktop and mobile in light and dark themes
 - [x] Navigation, theme toggle, mobile menu, and internal links verified in a headless browser
 - [x] Zero console errors, zero broken requests, zero emojis, zero em dashes
+- [x] Typography uses self-hosted Geist and Geist Mono with the OFL license included
 - [x] README documents the site structure, local preview, and deployment model
 
 ## Verification
@@ -38,6 +39,7 @@ Mayaagenticway as the open source flagship work.
 - Labels, button names, link names, image alt checks, and skip link focus all passed.
 - Static checks resolved every local link and anchor, validated CNAME and sitemap targets, and balanced CSS braces.
 - All JavaScript modules passed `node --check`; the forbidden glyph scan found no emojis and no em dashes.
+- Geist and Geist Mono are self-hosted woff2 files under the SIL Open Font License, with the license file committed.
 
 ## Context / Notes
 - Domain: `www.mayastranawaloka.com` via existing CNAME
