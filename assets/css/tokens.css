@@ -17,6 +17,8 @@
   --danger: #a5281d;
   --success: #3f6212;
   --focus: rgba(10, 10, 10, 0.25);
+  --scrollbar-thumb: rgba(10, 10, 10, 0.22);
+  --scrollbar-thumb-hover: rgba(10, 10, 10, 0.38);
   --grid-line: rgba(10, 10, 10, 0.06);
   --logo-filter: none;
 
@@ -68,6 +70,8 @@
   --danger: #f08a7d;
   --success: #a3c47a;
   --focus: rgba(234, 234, 231, 0.22);
+  --scrollbar-thumb: rgba(234, 234, 231, 0.22);
+  --scrollbar-thumb-hover: rgba(234, 234, 231, 0.38);
   --grid-line: rgba(234, 234, 231, 0.06);
   --logo-filter: invert(1);
 }
