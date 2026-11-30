@@ -10,18 +10,13 @@
     }
     text { font-family: "Geist", "Helvetica Neue", Arial, sans-serif; }
     .mono { font-family: "SFMono-Regular", "Cascadia Code", "Liberation Mono", monospace; }
-    .caret { animation: caret-blink 1.15s steps(1, end) infinite; }
     .pending-text { animation: pending-pulse 1.9s ease-in-out infinite; }
-    @keyframes caret-blink {
-      0%, 48% { opacity: 1; }
-      49%, 100% { opacity: 0; }
-    }
     @keyframes pending-pulse {
       0%, 100% { opacity: 0.45; }
       50% { opacity: 1; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .caret, .pending-text { animation: none; opacity: 1; }
+      .pending-text { animation: none; opacity: 1; }
     }
   </style>
   <rect x="0" y="0" width="1600" height="1000" rx="0" fill="#fafafa" stroke="none" opacity="1"/>
@@ -152,7 +147,6 @@
   <rect x="1410" y="136" width="166" height="34" rx="8" fill="#f4f4f5" stroke="none" opacity="1"/>
   <text x="1493" y="157" font-size="12.5" font-weight="500" fill="#111113" text-anchor="middle" letter-spacing="0" opacity="1">Hello there</text>
   <text x="1144" y="214" font-size="13.5" font-weight="400" fill="#111113" text-anchor="start" letter-spacing="0" opacity="1">Hello from the mock provider.</text>
-  <rect x="1340" y="201" width="2" height="14" fill="#5f5f63" class="caret"/>
   <text x="1144" y="235" font-size="10.5" font-weight="400" fill="#9a9aa3" text-anchor="start" letter-spacing="0" opacity="1">↑ 12   ↓ 6</text>
   <rect x="1144" y="264" width="432" height="54" rx="6" fill="#ffffff" stroke="#e4e4e7" opacity="1"/>
   <path d="M1162 289.2l2.6 2.6L1170 285" fill="none" stroke="#111113" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -190,9 +184,11 @@
   <text x="1160" y="874" font-size="12" font-weight="400" fill="#9a9aa3" text-anchor="start" letter-spacing="0" opacity="1">Ask about this project or paste an image</text>
   <text x="1160" y="918" font-size="10.5" font-weight="400" fill="#5f5f63" text-anchor="start" letter-spacing="0" opacity="1">Mock Chat</text>
   <path d="M1226 914l3 3 3-3" fill="none" stroke="#9a9aa3" stroke-width="1.2" stroke-linecap="round"/>
-  <path d="M1432 915h8v8h-8zM1434 912h4" fill="none" stroke="#9a9aa3" stroke-width="1.1"/>
-  <text x="1448" y="922" font-size="9.5" font-weight="400" fill="#9a9aa3" text-anchor="start" letter-spacing="0" opacity="1">paste</text>
+  <path d="M1244 915h8v8h-8zM1246 912h4" fill="none" stroke="#9a9aa3" stroke-width="1.1"/>
+  <text x="1260" y="922" font-size="9.5" font-weight="400" fill="#9a9aa3" text-anchor="start" letter-spacing="0" opacity="1">paste</text>
   <rect x="1528" y="896" width="32" height="32" rx="6" fill="#d4d4d8" stroke="none" opacity="1"/>
   <path d="M1544 920v-12M1538 914l6-6 6 6" fill="none" stroke="#fafafa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="1360" y="966" font-size="9" font-weight="400" fill="#9a9aa3" text-anchor="middle" letter-spacing="0" opacity="1">Enter to send · Shift + Enter for newline · Paste images</text>
+  <line x1="300" y1="56" x2="300" y2="1000" stroke="#d4d4d8" stroke-width="1"/>
+  <line x1="1120" y1="56" x2="1120" y2="1000" stroke="#d4d4d8" stroke-width="1"/>
 </svg>

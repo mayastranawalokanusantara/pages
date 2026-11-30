@@ -20,7 +20,7 @@ and Mayaagenticway as the open source foundation.
 - Footer identity reads `Mayastra Nawaloka Nusantara` and
   `by PT MAYASTRA NAWALOKA NUSANTARA`.
 - Mayacode interface art is SVG, generated as static assets in `assets/img`.
-  The workspace SVG includes a blinking stream caret and a pulsing approval state.
+  The workspace SVG includes a pulsing approval state and inline composer controls.
 
 ## Stack
 
