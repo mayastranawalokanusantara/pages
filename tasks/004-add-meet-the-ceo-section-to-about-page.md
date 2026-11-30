@@ -2,7 +2,7 @@
 id: "004"
 title: "Add meet the CEO section to about page"
 type: "feature"
-status: "in-progress"
+status: "done"
 created_at: "2026-11-30"
 updated_at: "2026-11-30"
 ---
