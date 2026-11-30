@@ -13,6 +13,9 @@ Plain HTML, CSS, and JavaScript. No framework, no build step, no package manager
 no analytics, and no remote fonts. The browser loads static files directly from
 the repository root.
 
+Typography uses self-hosted Geist and Geist Mono. The SIL Open Font License is in
+`assets/fonts/OFL.txt`.
+
 ## Pages
 
 ```text
