@@ -33,6 +33,10 @@ main {
   display: block;
 }
 
+main:focus {
+  outline: none;
+}
+
 h1,
 h2,
 h3,
