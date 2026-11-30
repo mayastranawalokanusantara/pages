@@ -230,17 +230,6 @@
   color: var(--text);
 }
 
-.footer-bottom {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding-block: 20px 28px;
-  border-top: 1px solid var(--border);
-  color: var(--text-faint);
-  font-size: 11.5px;
-}
-
 .brand-stage {
   position: relative;
   display: block;
@@ -396,12 +385,6 @@
 
   .footer-brand {
     grid-column: 1 / -1;
-  }
-
-  .footer-bottom {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 8px;
   }
 }
 
