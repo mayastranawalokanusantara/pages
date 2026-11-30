@@ -2,7 +2,7 @@
 id: "002"
 title: "Redesign pages flat and add SVG harness showcases"
 type: "feature"
-status: "in-progress"
+status: "done"
 created_at: "2026-11-30"
 updated_at: "2026-11-30"
 ---
@@ -15,21 +15,34 @@ system, and replace the CSS-only product sketches with real SVG artwork that
 recreates the Mayacode harness interface for the landing page and work page.
 
 ## Acceptance Criteria
-- [ ] Background is one flat surface with no alternating bands, gradients, blur, or shadows
-- [ ] Typography uses fewer sizes, one sans family, and a much larger display scale
-- [ ] Cards, buttons, forms, header, and footer follow the flat hairline system
-- [ ] Landing page uses a large Mayacode workspace SVG as the primary showcase
-- [ ] Landing page includes additional SVG harness states for approval and terminal review
-- [ ] Work page uses the SVG artwork instead of the CSS-only workspace sketch
-- [ ] Company copy positions AI integration as the focus, with Mayacode as the open source flagship
-- [ ] Header, footer, and favicon use the provided `assets/logo/logo.png`
-- [ ] Navbar left side shows a live UTC+7 digital clock instead of the Mayastra wordmark
-- [ ] Official contact email is `contact@mayastranawaloka.com` across every page and script
-- [ ] Only `index.html` lives at the root; every other page lives in `site-pages/`
-- [ ] All five content pages remain responsive, accessible, and internally linked
-- [ ] Browser checks pass at 1440, 390, and 320 widths in light and dark themes
-- [ ] Screenshots reviewed for flat backgrounds, large type, SVG rendering, and overflow
-- [ ] README and task records document the new design and assets
+- [x] Background is one flat surface with no alternating bands, gradients, blur, or shadows
+- [x] Typography uses fewer sizes, one sans family, and a much larger display scale
+- [x] Cards, buttons, forms, header, and footer follow the flat hairline system
+- [x] Landing page uses a large Mayacode workspace SVG as the primary showcase
+- [x] Landing page includes additional SVG harness states for approval and terminal review
+- [x] Work page uses the SVG artwork instead of the CSS-only workspace sketch
+- [x] Company copy positions AI integration as the focus, with Mayacode as the open source flagship
+- [x] Header, footer, and favicon use the provided `assets/logo/logo.png`
+- [x] Navbar left side shows a live UTC+7 digital clock instead of the Mayastra wordmark
+- [x] Official contact email is `contact@mayastranawaloka.com` across every page and script
+- [x] Only `index.html` lives at the root; every other page lives in `site-pages/`
+- [x] All five content pages remain responsive, accessible, and internally linked
+- [x] Browser checks pass at 1440, 390, and 320 widths in light and dark themes
+- [x] Screenshots reviewed for flat backgrounds, large type, SVG rendering, and overflow
+- [x] README and task records document the new design and assets
+
+## Verification
+- CSS scan found no gradients, box shadows, backdrop filters, or blur.
+- The root contains only `index.html`; all other pages live in `site-pages/`.
+- Three SVG artworks render in light and dark themes: workspace, write approval, and command review.
+- Each SVG embeds the Geist font, includes a title and description, and inverts cleanly in dark mode.
+- 17 screenshots reviewed at 1440, 390, and 320 widths, including dark theme, mobile menu, and filled form.
+- The UTC+7 clock rendered as `HH:MM:SS`, the logo loaded, and the favicon points to `assets/logo/logo.png`.
+- The contact page and every mailto route use `contact@mayastranawaloka.com`.
+- Browser checks passed on the source tree and on the assembled `_site` artifact, including the root 404.
+- Static checks passed for every local link, anchor, canonical URL, sitemap target, CSS brace pair, and SVG title.
+- The Pages workflow YAML parsed, and the assembled artifact served the dashboard and subpages correctly.
+- Forbidden glyph scan found no emojis and no em dashes in HTML, CSS, JavaScript, Markdown, XML, YAML, or SVG text.
 
 ## Context / Notes
 - Keep the site pure HTML, CSS, and JavaScript with no runtime packages
