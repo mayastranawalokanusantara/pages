@@ -1,4 +1,4 @@
-const CONTACT_EMAIL = "developer.mayastranawaloka@gmail.com";
+const CONTACT_EMAIL = "contact@mayastranawaloka.com";
 
 function setStatus(form, message, state) {
   const status = form.querySelector("[data-form-status]");

@@ -3,34 +3,52 @@
 Company profile for PT MAYASTRA NAWALOKA NUSANTARA, served from GitHub Pages at
 [www.mayastranawaloka.com](https://www.mayastranawaloka.com).
 
-The site introduces the company, its services, and its open source foundation:
-[Mayacode](https://github.com/mayastranawalokanusantara/mayacode) and
-[Mayaagenticway](https://github.com/mayastranawalokanusantara/mayaagenticway).
+The site presents the company as an AI integration practice. It covers AI
+integration, agentic systems, product engineering, and audit work, with Mayacode
+and Mayaagenticway as the open source foundation.
+
+## Design
+
+- One flat canvas, hairline borders, and no gradients, blur, or shadows.
+- Large Geist display type with a deliberately small set of sizes.
+- Light and dark themes with a saved browser preference.
+- A live UTC+7 clock in the navbar instead of a wordmark.
+- A supplied lotus mark from `assets/logo/logo.png` used in the header, footer,
+  and favicon.
+- Mayacode interface art is SVG, generated as static assets in `assets/img`.
 
 ## Stack
 
 Plain HTML, CSS, and JavaScript. No framework, no build step, no package manager,
-no analytics, and no remote fonts. The browser loads static files directly from
-the repository root.
+no analytics, and no remote fonts. Geist and Geist Mono are self-hosted under the
+SIL Open Font License in `assets/fonts/OFL.txt`.
 
-Typography uses self-hosted Geist and Geist Mono. The SIL Open Font License is in
-`assets/fonts/OFL.txt`.
-
-## Pages
+## Structure
 
 ```text
-index.html      company home, services snapshot, open work, principles
-services.html   harness engineering, integration, product delivery, audit
-work.html       Mayacode and Mayaagenticway product notes
-about.html      company, operating principles, legal identity
-contact.html    verified contact routes and a mailto project form
-404.html        not found page
+index.html                 landing page
+site-pages/
+  services.html            AI integration and delivery services
+  work.html                Mayacode and Mayaagenticway product notes
+  about.html               company, operating principles, legal identity
+  contact.html             official contact routes and mailto form
+  404.html                 branded not found page
+assets/
+  css/                     flat design system and page styles
+  js/                      theme, navigation, clock, form, copy behavior
+  fonts/                   self-hosted Geist and Geist Mono
+  img/                     SVG Mayacode workspace, approval, and terminal art
+  logo/logo.png            supplied company mark
+CNAME                      custom domain
+.nojekyll                  disables Jekyll processing
+robots.txt                 crawl rules
+sitemap.xml                public page index
 ```
 
-Shared CSS lives in `assets/css` and shared JavaScript in `assets/js`. Header and
-footer markup is repeated in each page on purpose so the site works without a
-build step or client-side include. When changing navigation or footer content,
-update every page.
+Only `index.html` lives at the repository root. Every other page lives in
+`site-pages/`. Header and footer markup is repeated on each page so the site
+works without a build step or client-side include. When changing navigation or
+footer content, update every page.
 
 ## Local preview
 
@@ -40,16 +58,18 @@ Use any static file server from the repository root:
 python3 -m http.server 8080
 ```
 
-Then open `http://localhost:8080`.
+Then open `http://localhost:8080`. Subpages live under
+`http://localhost:8080/site-pages/`.
 
 ## Deployment
 
 GitHub Pages serves the `main` branch at the repository root. `CNAME` points the
 site at `www.mayastranawaloka.com`, and `.nojekyll` disables Jekyll processing.
-There is no deployment workflow to maintain.
+There is no application build step.
 
-`robots.txt` disallows crawling of `tasks/`, which holds local planning records,
-and the 404 page.
+Only `index.html` is deployed at the root. The branded error page is available at
+`/site-pages/404.html`. GitHub Pages only auto-serves a custom 404 from the
+deployment root, so unknown paths fall back to the platform error page.
 
 ## Content rules
 
@@ -57,10 +77,12 @@ and the 404 page.
   phone numbers, team sizes, or performance metrics.
 - External links point to the official
   [GitHub organization](https://github.com/mayastranawalokanusantara).
-- Contact is the verified company email, `developer.mayastranawaloka@gmail.com`.
+- Official contact is `contact@mayastranawaloka.com`.
 - English copy, no emojis, no em dashes.
 - Theme preference is the only value stored in the browser.
+- The supplied logo file is not modified by the site.
 
 ## License
 
-MIT. Copyright (c) 2026 Mayastra Nawaloka Nusantara.
+MIT. Copyright (c) 2026 Mayastra Nawaloka Nusantara. Fonts are licensed under
+the SIL Open Font License as described in `assets/fonts/OFL.txt`.

@@ -2,9 +2,9 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  height: 40px;
-  padding: 0 16px;
+  gap: 9px;
+  height: 46px;
+  padding: 0 20px;
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
   background: var(--inverse);
@@ -16,25 +16,20 @@
   transition:
     background var(--fast) var(--ease),
     border-color var(--fast) var(--ease),
-    color var(--fast) var(--ease),
-    opacity var(--fast) var(--ease),
-    transform var(--fast) var(--ease);
+    color var(--fast) var(--ease);
 }
 
 .button:hover {
-  opacity: 0.9;
-  transform: translateY(-1px);
+  background: var(--inverse-hover);
 }
 
 .button:active {
-  opacity: 1;
-  transform: translateY(0) scale(0.99);
+  opacity: 0.78;
 }
 
 .button:disabled {
   cursor: not-allowed;
   opacity: 0.45;
-  transform: none;
 }
 
 .button svg {
@@ -44,21 +39,19 @@
 }
 
 .button-ghost {
-  border-color: var(--border);
+  border-color: var(--border-strong);
   background: transparent;
   color: var(--text);
 }
 
 .button-ghost:hover {
-  border-color: var(--border-strong);
-  background: var(--surface-muted);
-  opacity: 1;
+  border-color: var(--text);
+  background: transparent;
 }
 
 .button-small {
-  height: 34px;
-  padding: 0 13px;
-  border-radius: 7px;
+  height: 36px;
+  padding: 0 14px;
   font-size: 12.5px;
 }
 
@@ -73,13 +66,11 @@
   padding: 4px 9px;
   border: 1px solid var(--border);
   border-radius: var(--radius-full);
-  background: var(--surface-muted);
   color: var(--text-muted);
   font-size: 10px;
   font-weight: 500;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.02em;
   line-height: 1.4;
-  text-transform: uppercase;
   white-space: nowrap;
 }
 
@@ -90,21 +81,15 @@
 }
 
 .card {
-  position: relative;
-  padding: clamp(20px, 2.4vw, 28px);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  transition:
-    border-color var(--base) var(--ease),
-    box-shadow var(--base) var(--ease),
-    transform var(--base) var(--ease);
+  padding: 26px 0 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
 }
 
 .card:hover {
-  border-color: var(--border-strong);
-  box-shadow: var(--shadow);
-  transform: translateY(-2px);
+  border-color: var(--border);
 }
 
 .card-index {
@@ -112,53 +97,51 @@
   color: var(--text-faint);
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.02em;
 }
 
 .card-icon {
   display: grid;
-  width: 34px;
-  height: 34px;
+  width: 22px;
+  height: 22px;
   place-items: center;
-  margin-bottom: 22px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  background: var(--surface-muted);
+  margin-bottom: 28px;
   color: var(--text);
 }
 
 .card-icon svg {
-  width: 16px;
-  height: 16px;
+  width: 18px;
+  height: 18px;
 }
 
 .card h3 {
-  margin-top: 12px;
+  margin-top: 14px;
+  font-size: var(--heading-sm);
 }
 
 .card p {
-  margin-top: 10px;
+  max-width: 46ch;
+  margin-top: 12px;
   color: var(--text-muted);
-  font-size: 13.5px;
+  font-size: 14px;
   line-height: 1.6;
 }
 
 .card .link-arrow {
-  margin-top: 22px;
+  margin-top: 24px;
 }
 
 .tag-list {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-top: 18px;
+  margin-top: 20px;
 }
 
 .tag-list li {
   padding: 4px 8px;
   border: 1px solid var(--border);
   border-radius: var(--radius-xs);
-  background: var(--surface-muted);
   color: var(--text-muted);
   font-size: 10.5px;
   line-height: 1.4;
@@ -186,10 +169,9 @@
 }
 
 .inline-code {
-  padding: 2px 5px;
+  padding: 1px 4px;
   border: 1px solid var(--border);
   border-radius: var(--radius-xs);
-  background: var(--surface-muted);
   color: var(--text);
   font-family: var(--font-mono);
   font-size: 0.86em;
@@ -198,8 +180,8 @@
 .code-block {
   overflow: hidden;
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  background: var(--surface);
+  border-radius: var(--radius-sm);
+  background: transparent;
 }
 
 .code-block-head {
@@ -209,21 +191,20 @@
   gap: 16px;
   padding: 10px 14px;
   border-bottom: 1px solid var(--border);
-  background: var(--surface-muted);
   color: var(--text-faint);
   font-family: var(--font-mono);
   font-size: 10.5px;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
 }
 
 .code-block pre {
   margin: 0;
-  padding: 14px;
+  padding: 16px 14px;
   overflow-x: auto;
   color: var(--text-muted);
   font-family: var(--font-mono);
   font-size: 12px;
-  line-height: 1.8;
+  line-height: 1.7;
 }
 
 .code-block code {
@@ -240,7 +221,7 @@
   align-items: flex-start;
   gap: 10px;
   color: var(--text-muted);
-  font-size: 13.5px;
+  font-size: 14px;
   line-height: 1.5;
 }
 
@@ -260,22 +241,20 @@
 .field label {
   color: var(--text-muted);
   font-size: 12px;
-  font-weight: 500;
 }
 
 .field input,
 .field textarea {
   width: 100%;
-  padding: 11px 12px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  background: var(--surface);
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 1px solid var(--border-strong);
+  border-radius: 0;
+  background: transparent;
   color: var(--text);
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.5;
-  transition:
-    border-color var(--fast) var(--ease),
-    box-shadow var(--fast) var(--ease);
+  transition: border-color var(--fast) var(--ease);
 }
 
 .field input::placeholder,
@@ -285,18 +264,17 @@
 
 .field input:hover,
 .field textarea:hover {
-  border-color: var(--border-strong);
+  border-bottom-color: var(--text-faint);
 }
 
 .field input:focus,
 .field textarea:focus {
   outline: none;
-  border-color: var(--text-faint);
-  box-shadow: 0 0 0 3px var(--focus);
+  border-bottom-color: var(--text);
 }
 
 .field textarea {
-  min-height: 132px;
+  min-height: 120px;
   resize: vertical;
 }
 
@@ -344,9 +322,20 @@
   display: block;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .card:hover,
-  .button:hover {
-    transform: none;
-  }
+.copy-button {
+  padding: 2px 0;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  transition: color var(--fast) var(--ease);
+}
+
+.copy-button:hover {
+  color: var(--text);
+}
+
+.caption {
+  color: var(--text-faint);
+  font-size: 12px;
+  line-height: 1.5;
 }
