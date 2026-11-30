@@ -60,16 +60,24 @@ export function initCopyButtons() {
     button.addEventListener("click", async () => {
       const text = button.getAttribute("data-copy") ?? "";
       const original = button.textContent;
+      let copied = false;
       try {
         if (navigator.clipboard?.writeText) {
           await navigator.clipboard.writeText(text);
-        } else {
-          fallbackCopy(text);
+          copied = true;
         }
-        button.textContent = "Copied";
       } catch {
-        button.textContent = "Copy failed";
+        copied = false;
       }
+      if (!copied) {
+        try {
+          fallbackCopy(text);
+          copied = true;
+        } catch {
+          copied = false;
+        }
+      }
+      button.textContent = copied ? "Copied" : "Copy failed";
       window.setTimeout(() => {
         button.textContent = original;
       }, 1600);
