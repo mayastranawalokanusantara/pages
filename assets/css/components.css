@@ -92,12 +92,20 @@
   border-color: var(--border);
 }
 
+.card-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
 .card-index {
   display: block;
   color: var(--text-faint);
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.02em;
+  line-height: 1;
 }
 
 .card-icon {
@@ -105,7 +113,6 @@
   width: 22px;
   height: 22px;
   place-items: center;
-  margin-bottom: 28px;
   color: var(--text);
 }
 
@@ -115,7 +122,7 @@
 }
 
 .card h3 {
-  margin-top: 14px;
+  margin-top: 0;
   font-size: var(--heading-sm);
 }
 
