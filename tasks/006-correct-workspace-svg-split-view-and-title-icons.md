@@ -16,17 +16,27 @@ to the right rail. Replace the settings glyph that looked like a second sun with
 a proper gear, and show a single moon theme control.
 
 ## Acceptance Criteria
-- [ ] Explorer stays on the left with README.md selected
-- [ ] Read-only Monaco editor occupies the center with line numbers and file tab
-- [ ] Chat moves to the right rail with messages, approval card, and composer
-- [ ] Title bar shows one gear, one moon, and the window controls
-- [ ] No duplicate sun glyph remains
-- [ ] Landing and work page alt text and captions describe the split view
-- [ ] Browser checks and SVG render inspection pass
-- [ ] Screenshots reviewed for layout accuracy and clipping
-- [ ] Task records describe the correction
+- [x] Explorer stays on the left with README.md selected
+- [x] Read-only Monaco editor occupies the center with line numbers and file tab
+- [x] Chat moves to the right rail with messages, approval card, and composer
+- [x] Title bar shows one gear, one moon, and the window controls
+- [x] No duplicate sun glyph remains
+- [x] Landing and work page alt text and captions describe the split view
+- [x] Browser checks and SVG render inspection pass
+- [x] Screenshots reviewed for layout accuracy and clipping
+- [x] Task records describe the correction
 
 ## Context / Notes
 - The real Mayacode split view opens the file in the center and moves chat right
 - Keep the existing light palette and embedded Geist font
 - Preserve the 1600 by 1000 canvas
+
+## Verification
+- The workspace now matches the real split view: explorer left, read-only editor center, chat right.
+- `README.md` is selected in the explorer and open in the center tab with line numbers.
+- The editor tab reports `MARKDOWN` and `29 lines`, matching the rendered code block.
+- The chat rail includes the mock conversation, `read_file` row, pending write diff, context bar, and composer.
+- The title bar shows one proper gear, one moon, and the three window controls. The duplicate sun is gone.
+- The 1600 by 1000 SVG was rendered directly and inspected for clipping and hierarchy.
+- Landing and work page alt text and captions now describe the split view accurately.
+- Static and browser checks passed on the source tree with no overflow or console errors.
