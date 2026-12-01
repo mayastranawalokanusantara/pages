@@ -62,3 +62,4 @@ account, and renders the live public contribution total and graph.
 - The UTDI start date is 15 September 2022, with NIM 225410001 for S1 and NIM 267110003 for the current S2 program. Both identifiers are in the Person schema.
 - The founder page also ends with the same full-bleed closing logo stage used on every other page.
 - Campus naming is written as Universitas Teknologi Digital Indonesia (UTDI) in Yogyakarta, not as part of the institution name.
+- The full legal name appears once in visible copy on the About page and once in the founder profile facts; every other visible reference uses Gilang Teja Krishna.
