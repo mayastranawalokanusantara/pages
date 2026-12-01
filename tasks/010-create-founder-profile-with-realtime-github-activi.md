@@ -59,3 +59,4 @@ account, and renders the live public contribution total and graph.
 - The page states that the private body of work is roughly 99x larger than the published surface and stays private.
 - Removed the private `agenticway` and `skripsipaicode` links after verifying repository visibility; only public repositories remain.
 - The footer now carries the Mayastra mark and the same brand lockup on every page, including the founder profile.
+- The UTDI start date is 15 September 2022, with NIM 225410001 for S1 and NIM 267110003 for the current S2 program. Both identifiers are in the Person schema.
