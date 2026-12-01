@@ -53,3 +53,7 @@ account, and renders the live public contribution total and graph.
 - The founder page has ProfilePage and full Person schema with birth date, birthplace, UTDI, award, personal GitHub, and a dedicated 1200x630 founder OG cover.
 - Sitemap, llms.txt, README, home facts, About, and footer all include the founder page.
 - Browser checks passed at 1440, 390, and 320 widths, including the live GitHub state and contribution total.
+
+## Revision: open-source scope
+- Only public open-source repositories are linked from the build section.
+- The page states that the private body of work is roughly 99x larger than the published surface and stays private.
