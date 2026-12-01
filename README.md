@@ -94,7 +94,8 @@ company, website, founder, and contact point consistent across pages.
   engineering, and audit.
 - Work: SoftwareApplication entries for Mayacode and Mayaagenticway.
 - About: AboutPage with the Organization and founder Person.
-- Founder: ProfilePage with birth date, birthplace, UTDI education, METARISE
+- Founder: ProfilePage with birth date, birthplace, Universitas Teknologi Digital
+  Indonesia (UTDI) education, METARISE
   award, personal GitHub, and the full founder story.
 - Contact: ContactPage with the official ContactPoint.
 

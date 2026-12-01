@@ -61,3 +61,4 @@ account, and renders the live public contribution total and graph.
 - The footer uses the same text-only brand lockup on every page; the lotus mark stays exclusive to the full-bleed closing stage and favicon.
 - The UTDI start date is 15 September 2022, with NIM 225410001 for S1 and NIM 267110003 for the current S2 program. Both identifiers are in the Person schema.
 - The founder page also ends with the same full-bleed closing logo stage used on every other page.
+- Campus naming is written as Universitas Teknologi Digital Indonesia (UTDI) in Yogyakarta, not as part of the institution name.

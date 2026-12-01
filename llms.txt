@@ -7,6 +7,8 @@
 - Legal name: PT MAYASTRA NAWALOKA NUSANTARA
 - Brand: Mayastra Nawaloka Nusantara
 - Founder and CEO: I Putu Gede Gilang Teja Krishna (Gilang Teja Krishna)
+- Education: Universitas Teknologi Digital Indonesia (UTDI), Yogyakarta
+- NIM: 225410001 (S1), 267110003 (S2)
 - Base: Indonesia
 - Focus: AI integration, agentic systems, AI product engineering, audit and hardening
 - Contact: contact@mayastranawaloka.com
