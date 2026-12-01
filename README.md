@@ -37,13 +37,14 @@ site-pages/
   services.html            AI integration and delivery services
   work.html                Mayacode and Mayaagenticway product notes
   about.html               company, leadership, operating principles, legal identity
+  gilang-teja-krishna.html founder profile, biography, and live GitHub activity
   contact.html             official contact routes and mailto form
   404.html                 branded not found page
 assets/
   css/                     flat design system and page styles
-  js/                      theme, navigation, clock, form, copy behavior
+  js/                      theme, navigation, clock, form, copy, and live GitHub data
   fonts/                   self-hosted Geist and Geist Mono
-  img/                     SVG Mayacode artwork and the OG cover
+  img/                     SVG Mayacode artwork, portraits, and OG covers
   logo/logo.png            supplied company mark
 llms.txt                   concise company and page summary for AI crawlers
 CNAME                      custom domain
@@ -86,17 +87,26 @@ company, website, founder, and contact point consistent across pages.
 
 - Organization: legal name, brand, country, GitHub, contact email, focus areas,
   and founder reference.
-- Person: `Gilang Teja Krishna`, founder and Chief Executive Officer.
+- Person: `I Putu Gede Gilang Teja Krishna`, known as `Gilang Teja Krishna`,
+  founder and Chief Executive Officer.
 - Home: WebPage linked to the Organization and WebSite.
 - Services: Service ItemList for AI integration, agentic workflows, product
   engineering, and audit.
 - Work: SoftwareApplication entries for Mayacode and Mayaagenticway.
 - About: AboutPage with the Organization and founder Person.
+- Founder: ProfilePage with birth date, birthplace, UTDI education, METARISE
+  award, personal GitHub, and the full founder story.
 - Contact: ContactPage with the official ContactPoint.
 
-The social cover lives at `assets/img/og-cover.png`. `sitemap.xml`, `robots.txt`,
-and `llms.txt` keep crawler discovery explicit. No street address, phone number,
-founding date, or social profile is invented.
+The founder page loads the GitHub profile and contribution calendar live at page
+load, with a manual refresh action. The company social cover lives at
+`assets/img/og-cover.png`; the founder social cover lives at
+`assets/img/og-founder.png`. The founder portrait is the public GitHub avatar,
+served locally from `assets/img/gilang-teja-krishna.jpg`.
+
+`sitemap.xml`, `robots.txt`, and `llms.txt` keep crawler discovery explicit. No
+street address, phone number, founding date, or unverified social profile is
+invented.
 
 ## Content rules
 
