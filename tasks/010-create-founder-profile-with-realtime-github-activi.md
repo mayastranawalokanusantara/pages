@@ -2,7 +2,7 @@
 id: "010"
 title: "Create founder profile with realtime GitHub activity"
 type: "feature"
-status: "in-progress"
+status: "done"
 created_at: "2026-12-01"
 updated_at: "2026-12-01"
 ---
