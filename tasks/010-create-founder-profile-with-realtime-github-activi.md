@@ -57,3 +57,5 @@ account, and renders the live public contribution total and graph.
 ## Revision: open-source scope
 - Only public open-source repositories are linked from the build section.
 - The page states that the private body of work is roughly 99x larger than the published surface and stays private.
+- Removed the private `agenticway` and `skripsipaicode` links after verifying repository visibility; only public repositories remain.
+- The footer now carries the Mayastra mark and the same brand lockup on every page, including the founder profile.

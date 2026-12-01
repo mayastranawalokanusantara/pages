@@ -15,9 +15,9 @@ and Mayaagenticway as the open source foundation.
 - Light and dark themes with a saved browser preference.
 - Thin translucent scrollbars with a transparent track on every page.
 - A live UTC+7 clock as the only navbar brand element.
-- The supplied lotus mark from `assets/logo/logo.png` is used in a full-bleed
-  stage below the footer, scaled to the page width with its bottom edge flush to
-  the document end, and as the favicon.
+- The supplied lotus mark from `assets/logo/logo.png` is used in the footer, in
+  the full-bleed stage below the footer, and as the favicon. The footer lockup is
+  identical across every page.
 - Footer identity reads `Mayastra Nawaloka Nusantara` and
   `by PT MAYASTRA NAWALOKA NUSANTARA`.
 - Mayacode interface art is SVG, generated as static assets in `assets/img`.
